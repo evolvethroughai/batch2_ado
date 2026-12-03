@@ -9,6 +9,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      #deployment steps
       - name: Step 1 - Checkout Repository Source Code
         uses: actions/checkout@v4
 
