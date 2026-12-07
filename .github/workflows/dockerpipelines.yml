@@ -23,5 +23,5 @@ jobs:
       - name: Step 3 - Build Docker Image and Push to ACR
         run: |
           # Build the Docker image and push it to Azure Container Registry
-          docker build -t reg12345.azurecr.io/my-custom-app:v1 app/
-          docker push reg12345.azurecr.io/my-custom-app:v1
+          docker build -t reg12345.azurecr.io/vasu_image:v1 app/
+          docker push reg12345.azurecr.io/vasu_image:v1
